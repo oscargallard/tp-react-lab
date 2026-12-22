@@ -1,4 +1,6 @@
-* {
+*,
+*::before,
+*::after {
   box-sizing: border-box;
   margin: 0;
   padding: 0;
@@ -69,4 +71,19 @@ body {
   height: 100%;
   border: 0;
   display: block;
+}
+
+@media (max-width: 600px) {
+  .mapa-page {
+    padding: 14px;
+  }
+
+  .mapa-card {
+    padding: 18px;
+    border-radius: 14px;
+  }
+
+  .mapa-frame-wrapper {
+    aspect-ratio: 4 / 3;
+  }
 }
