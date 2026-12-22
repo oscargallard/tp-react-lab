@@ -13,6 +13,12 @@ body {
   color: #f8fafc;
 }
 
+#root {
+  width: 100%;
+  max-width: 100%;
+  border-inline: none;
+}
+
 .mapa-page {
   min-height: 100vh;
   display: flex;
@@ -47,8 +53,9 @@ body {
 }
 
 .mapa-card h1 {
+  color: #f8fafc;
   font-size: clamp(1.5rem, 3vw, 2.1rem);
-  margin-bottom: 6px;
+  margin: 0 0 6px;
 }
 
 .mapa-subtitulo {
@@ -60,6 +67,7 @@ body {
 .mapa-frame-wrapper {
   position: relative;
   width: 100%;
+  min-height: 450px;
   aspect-ratio: 16 / 9;
   border-radius: 12px;
   overflow: hidden;
@@ -84,6 +92,7 @@ body {
   }
 
   .mapa-frame-wrapper {
+    min-height: 320px;
     aspect-ratio: 4 / 3;
   }
 }

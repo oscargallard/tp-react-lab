@@ -1,5 +1,5 @@
 import MapaUpateco from "./componentes/MapaUpateco";
-import "./index.css";
+import "./App.css";
 
 function App() {
   return <MapaUpateco />;
