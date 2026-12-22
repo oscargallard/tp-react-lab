@@ -1,0 +1,9 @@
+Trabajo Práctico - React (Grupo 1: UPATecO)
+Alumno: Oscar Luis Gallardo
+
+Repositorio GitHub:
+https://github.com/oscargallard/tp-react-lab
+
+Sitio publicado (GitHub Pages):
+https://oscargallard.github.io/tp-react-lab/
+
